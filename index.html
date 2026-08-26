@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pequenos detalhes, grandes sabores</title>
+  <!-- Vínculo indispensável com a folha de estilo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra Superior de Acessibilidade -->
+  <div class="top-bar">
+    <div class="accessibility-controls">
+      <button id="btnAumentarFonte" title="Aumentar Fonte">A+</button>
+      <button id="btnDiminuirFonte" title="Diminuir Fonte">A-</button>
+      <button id="btnTema" title="Alternar Tema">🌙 Modo Escuro</button>
+    </div>
+  </div>
+
+  <main class="container">
+    
+    <!-- Cabeçalho Principal e Imagem com Créditos -->
+    <header class="hero">
+      <span class="tag">Pequenos detalhes, grandes sabores</span>
+      <h1>DOCEria MILI</h1>
+      <p>Adoce sua vida com os doces da Mili.
+        Aqui, nós te ajudamos a fazer uma compra consciente e justa com nossa calculadora personalizada.</p>
+      
+      <div class="image-wrapper">
+        <img src="https://massamadreblog.com.br/wp-content/uploads/2019/05/290332-tudo-o-que-voce-precisa-saber-sobre-as-novidades-na-confeitaria-fique-por-dentro-e-se-inspire.jpg" alt="Equipe de programadores trabalhando em ambiente tecnológico">
+      </div>
+      <span class="image-credits">Foto por Unsplash / Studio (Uso livre para fins educacionais)</span>
+    </header>
+
+    <!-- Cards Comparativos -->
+    <section class="card-grid">
+      <div class="card card-warning">
+        <h3>Top 3 opções de bolos mais pedidos</h3>
+        <ul>
+          <li><strong>Ouro branco:</strong> Camadas delicadas de chocolate e creme aveludado, combinadas à crocância do clássico Ouro Branco, criando uma experiência elegante e irresistível.</li>
+          <li><strong>Prestigio:</strong>A intensidade do chocolate encontra a suavidade do coco cremoso, formando uma combinação clássica, equilibrada e envolvente.</li>
+          <li><strong>Dois amores:</strong>Uma harmoniosa combinação entre brigadeiro de chocolate e brigadeiro branco, unindo intensidade e delicadeza em cada camada. </li>
+        </ul>
+      </div>
+
+      <div class="card card-success">
+        <h3>Top 3 brigadeiros mais pedidos</h3>
+        <ul>
+          <li><strong>Café:</strong> A intensidade do café encontra a cremosidade do brigadeiro, resultando em um sabor sofisticado, marcante e delicadamente equilibrado.</li>
+          <li><strong>Brigadeiro de amendoin:</strong>A cremosidade do brigadeiro se une ao sabor envolvente do amendoim, criando uma combinação delicada, aconchegante e irresistível.</li>
+          <li><strong>Brigadeiro de nutella com ninho:</strong> Chocolate e creme de avelã se encontram em uma textura aveludada, proporcionando um sabor intenso, sofisticado e indulgente.</li>
+        </ul>
+    </section>
+    <div>
+    </div>
+
+
+ <!-- Calculadora de Festa -->
+
+<section class="game-card">
+
+  <h2>🍰 Calculadora da Mili</h2>
+
+  <p>
+    Descubra uma estimativa de doces e bolo
+    para sua festa.
+  </p>
+
+
+  <!-- Adultos -->
+
+  <div class="input-group">
+
+    <label for="quantidadeAdultos">
+      👩 Quantidade de adultos:
+    </label>
+
+    <div class="input-wrapper">
+
+      <input
+        type="number"
+        id="quantidadeAdultos"
+        placeholder="Ex: 50"
+        min="0"
+        step="1"
+      >
+
+    </div>
+
+  </div>
+
+
+  <!-- Crianças -->
+
+  <div class="input-group">
+
+    <label for="quantidadeCriancas">
+      🧒 Quantidade de crianças:
+    </label>
+
+    <div class="input-wrapper">
+
+      <input
+        type="number"
+        id="quantidadeCriancas"
+        placeholder="Ex: 7"
+        min="0"
+        step="1"
+      >
+
+    </div>
+
+  </div>
+
+
+  <!-- Botão -->
+
+  <div class="input-wrapper">
+
+    <button
+      id="btnCalcular"
+      class="btn-neon"
+      type="button"
+    >
+      🍬 CALCULAR QUANTIDADE
+    </button>
+
+  </div>
+
+
+  <!-- Resultado -->
+
+  <div
+    id="resultado"
+    class="result-box hidden"
+  >
+
+    <h3>🎉 Sua estimativa:</h3>
+
+    <p id="textoResultado"></p>
+
+  </div>
+
+</section>
+  </div>
+
+</section>
+
+   <!-- Nossos Kits Festa -->
+
+<section class="game-card">
+
+  <h2>Nossos Kits Festa</h2>
+
+  <p>
+    Escolha o kit que combina com a sua comemoração.
+    Cada opção foi preparada para tornar seu momento ainda mais doce.
+  </p>
+
+
+  <div class="kits-container">
+
+
+    <!-- =====================================
+         KIT 1
+         ===================================== -->
+
+    <div class="kit-card">
+
+      <img
+        src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+        alt="Bolo decorado para festa"
+        class="kit-image"
+      >
+
+      <div class="kit-info">
+
+        <h3>Kit Pequeno Encanto</h3>
+
+        <p class="kit-description">
+          Uma opção delicada e acessível para pequenas
+          celebrações, reunindo bolo e brigadeiros
+          preparados com carinho.
+        </p>
+
+        <p class="kit-quantity">
+          🍰 1 kg de bolo<br>
+          🍫 50 brigadeiros de 20g
+        </p>
+
+        <p class="kit-price">
+          R$ 120,00
+        </p>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- =====================================
+         KIT 2
+         ===================================== -->
+
+    <div class="kit-card">
+
+      <img
+        src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=600&q=80"
+        alt="Bolo e doces para comemoração"
+        class="kit-image"
+      >
+
+      <div class="kit-info">
+
+        <h3>Kit Doce Celebração</h3>
+
+        <p class="kit-description">
+          Uma escolha equilibrada para comemorações
+          especiais, com maior variedade de doces
+          e um bolo para compartilhar.
+        </p>
+
+        <p class="kit-quantity">
+          🍰 3 kg de bolo<br>
+          🍫 100 a 200 brigadeiros de 20g
+        </p>
+
+        <p class="kit-price">
+          R$ 180,00
+        </p>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- =====================================
+         KIT 3
+         ===================================== -->
+
+    <div class="kit-card">
+
+      <img
+        src="https://images.tcdn.com.br/img/img_prod/913527/kit_festa_fun_1023_1_6c945666f5567abb8bea92ad3ecc11ea.jpg"
+        alt="Mesa com doces e bolo para festa"
+        class="kit-image"
+      >
+
+      <div class="kit-info">
+
+        <h3>Kit Grande Celebração</h3>
+
+        <p class="kit-description">
+          Uma experiência completa para grandes
+          celebrações, com um bolo generoso e uma
+          seleção especial de brigadeiros.
+        </p>
+
+        <p class="kit-quantity">
+          🍰 6 kg de bolo<br>
+          🍫 200 a 300 brigadeiros de 20g
+        </p>
+
+        <p class="kit-price">
+          R$ 210,00
+        </p>
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</section>
+    <!-- Seção de Conclusão e Parceria SEED-PR -->
+    <section class="game-card conclusion-card">
+      <h2>Sobre a doceria Mili</h2>
+      <p>
+  A <strong>Doces da Mili</strong> nasceu do desejo de transformar momentos
+  especiais em <em>memórias doces e inesquecíveis</em>. Cada receita é
+  preparada com dedicação, ingredientes selecionados e atenção a cada detalhe,
+  unindo sabor, delicadeza e uma apresentação especial. Mais do que oferecer
+  doces, buscamos proporcionar uma experiência acolhedora, feita para celebrar
+  conquistas, encontros e momentos que merecem ser lembrados. Porque, para nós,
+  cada doce carrega um pouco de <strong>carinho, sonhos e dedicação</strong>. Conheça nossa loja fisíca localizada na rua <em>Antonia Molina Bella, 610 - Cidade Industrial de Curitiba,</em><storng>a Doceria Mili também está nas ruas fazendo entregas, para mais informações sobre entre em contato com (41) 99642-5674</storng>
+</p>
+      
+      <div class="cta-box">
+        <a href="https://www.instagram.com/doces.mili?igsi=OHN6NmVlYjAxbW5m" target="_blank" rel="noopener noreferrer" class="btn-neon link-saibamais">
+          🤎 @doceriagoumet.mili
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Script JS do projeto -->
+  <script src="script.js"></script>
+</body>
+</html>

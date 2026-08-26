@@ -1,0 +1,719 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+
+/* =========================================
+   TEMA ESCURO - DOCES DA MILI
+   ========================================= */
+
+:root {
+
+  --bg-color: #24152b;
+  --panel-bg: #35203d;
+
+  --text-color: #ffffff;
+  --text-muted: #e0cfe4;
+
+  --primary-neon: #ce93d8;
+  --secondary-neon: #ab47bc;
+
+  --accent-green: #ba68c8;
+  --accent-red: #f48fb1;
+
+  --border-color: #704579;
+
+}
+
+
+/* =========================================
+   TEMA CLARO - DOCES DA MILI
+   ========================================= */
+
+body.light-mode {
+
+  --bg-color: #f3e5f5;
+  --panel-bg: #ffffff;
+
+  --text-color: #2d1b33;
+  --text-muted: #6d5a70;
+
+  --primary-neon: #ab47bc;
+  --secondary-neon: #ce93d8;
+
+  --accent-green: #ba68c8;
+  --accent-red: #ec709b;
+
+  --border-color: #e1bee7;
+
+}
+
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+   ========================================= */
+
+* {
+
+  box-sizing: border-box;
+
+  margin: 0;
+
+  padding: 0;
+
+  transition:
+    background-color 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+
+}
+
+
+html {
+
+  font-size: 16px;
+
+}
+
+
+body {
+
+  font-family: 'Quicksand', sans-serif;
+
+  background-color: var(--bg-color);
+
+  color: var(--text-color);
+
+  padding: 20px 10px;
+
+  line-height: 1.6;
+
+}
+
+
+.container {
+
+  max-width: 900px;
+
+  margin: 0 auto;
+
+}
+
+
+/* =========================================
+   ACESSIBILIDADE
+   ========================================= */
+
+.top-bar {
+
+  max-width: 900px;
+
+  margin: 0 auto 20px auto;
+
+  display: flex;
+
+  justify-content: flex-end;
+
+}
+
+
+.accessibility-controls {
+
+  display: flex;
+
+  gap: 8px;
+
+}
+
+
+.accessibility-controls button {
+
+  background: var(--panel-bg);
+
+  color: var(--text-color);
+
+  border: 1px solid var(--primary-neon);
+
+  padding: 8px 12px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  font-family: 'Poppins', sans-serif;
+
+}
+
+
+.accessibility-controls button:hover {
+
+  background: var(--primary-neon);
+
+  color: #ffffff;
+
+}
+
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+
+.hero {
+
+  text-align: center;
+
+  margin-bottom: 35px;
+
+}
+
+
+.tag {
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--primary-neon),
+      var(--secondary-neon)
+    );
+
+  color: #ffffff;
+
+  font-family: 'Poppins', sans-serif;
+
+  font-weight: 700;
+
+  padding: 5px 14px;
+
+  border-radius: 20px;
+
+  font-size: 0.8rem;
+
+  letter-spacing: 1px;
+
+}
+
+
+h1,
+h2,
+h3 {
+
+  font-family: 'Poppins', sans-serif;
+
+  text-transform: uppercase;
+
+}
+
+
+.hero h1 {
+
+  font-size: 2.2rem;
+
+  margin: 15px 0 10px 0;
+
+  color: var(--primary-neon);
+
+}
+
+
+.hero p {
+
+  color: var(--text-muted);
+
+  max-width: 650px;
+
+  margin: 0 auto;
+
+}
+
+
+/* =========================================
+   IMAGEM
+   ========================================= */
+
+.image-wrapper {
+
+  margin-top: 25px;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  border: 3px solid var(--primary-neon);
+
+  box-shadow:
+    0 5px 18px rgba(171, 71, 188, 0.25);
+
+}
+
+
+.image-wrapper img {
+
+  width: 100%;
+
+  height: 320px;
+
+  object-fit: cover;
+
+  display: block;
+
+}
+
+
+.image-credits {
+
+  font-size: 0.75rem;
+
+  color: var(--text-muted);
+
+  margin-top: 8px;
+
+  text-align: center;
+
+  display: block;
+
+}
+
+
+/* =========================================
+   CARDS
+   ========================================= */
+
+.card-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+
+}
+
+
+.card,
+.game-card {
+
+  background-color: var(--panel-bg);
+
+  padding: 24px;
+
+  border-radius: 18px;
+
+  border: 1px solid var(--border-color);
+
+  margin-bottom: 25px;
+
+  box-shadow:
+    0 5px 15px rgba(171, 71, 188, 0.15);
+
+}
+
+
+.card-warning {
+
+  border-left: 5px solid var(--accent-red);
+
+}
+
+
+.card-success {
+
+  border-left: 5px solid var(--accent-green);
+
+}
+
+
+.card ul {
+
+  padding-left: 18px;
+
+  margin-top: 10px;
+
+}
+
+
+.card li {
+
+  margin-bottom: 8px;
+
+}
+
+
+/* =========================================
+   CALCULADORA
+   ========================================= */
+
+.input-group {
+
+  margin-top: 15px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+}
+
+
+.input-wrapper {
+
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+}
+
+
+input[type="number"] {
+
+  flex: 1;
+
+  min-width: 180px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid var(--border-color);
+
+  background-color: var(--bg-color);
+
+  color: var(--text-color);
+
+  font-size: 1rem;
+
+  font-family: 'Quicksand', sans-serif;
+
+}
+
+
+input[type="number"]::placeholder {
+
+  color: var(--text-muted);
+
+}
+
+
+/* =========================================
+   BOTÕES
+   ========================================= */
+
+.btn-neon {
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--primary-neon),
+      var(--secondary-neon)
+    );
+
+  color: #ffffff;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  font-family: 'Poppins', sans-serif;
+
+  font-weight: bold;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  text-align: center;
+
+}
+
+
+.btn-neon:hover {
+
+  filter: brightness(1.08);
+
+  transform: translateY(-1px);
+
+}
+
+
+/* =========================================
+   RESULTADO
+   ========================================= */
+
+.result-box {
+
+  margin-top: 20px;
+
+  padding: 15px;
+
+  background-color: rgba(206, 147, 216, 0.15);
+
+  border: 1px solid var(--primary-neon);
+
+  border-radius: 12px;
+
+}
+
+
+.hidden {
+
+  display: none;
+
+}
+
+
+/* =========================================
+   TABELA
+   ========================================= */
+
+.table-responsive {
+
+  overflow-x: auto;
+
+  margin-top: 15px;
+
+}
+
+
+.gamer-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  text-align: left;
+
+}
+
+
+.gamer-table th,
+.gamer-table td {
+
+  padding: 12px 14px;
+
+  border: 1px solid var(--border-color);
+
+}
+
+
+.gamer-table th {
+
+  background-color:
+    rgba(206, 147, 216, 0.15);
+
+  color: var(--primary-neon);
+
+  font-family: 'Poppins', sans-serif;
+
+}
+
+
+/* =========================================
+   CONCLUSÃO
+   ========================================= */
+
+.conclusion-card {
+
+  border: 2px solid var(--primary-neon);
+
+  background:
+    linear-gradient(
+      180deg,
+      var(--panel-bg) 0%,
+      rgba(206, 147, 216, 0.12) 100%
+    );
+
+}
+
+
+.conclusion-card p {
+
+  margin-top: 10px;
+
+  color: var(--text-muted);
+
+}
+
+
+.cta-box {
+
+  margin-top: 20px;
+
+  text-align: center;
+
+}
+
+
+.link-saibamais {
+
+  display: inline-block;
+
+  text-decoration: none;
+
+  padding: 14px 24px;
+
+  font-size: 0.95rem;
+
+}
+/* =========================================
+   KITS FESTA
+   ========================================= */
+
+.kits-container {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+
+  margin-top: 25px;
+
+}
+
+
+/* Card individual */
+
+.kit-card {
+
+  background-color: var(--panel-bg);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 5px 15px rgba(171, 71, 188, 0.12);
+
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+
+}
+
+
+/* Efeito ao passar o mouse */
+
+.kit-card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 10px 25px rgba(171, 71, 188, 0.25);
+
+}
+
+
+/* Imagem */
+
+.kit-image {
+
+  width: 100%;
+
+  height: 220px;
+
+  object-fit: cover;
+
+  display: block;
+
+}
+
+
+/* Informações */
+
+.kit-info {
+
+  padding: 20px;
+
+}
+
+
+/* Nome do kit */
+
+.kit-info h3 {
+
+  color: var(--primary-neon);
+
+  font-size: 1.15rem;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* Descrição */
+
+.kit-description {
+
+  color: var(--text-muted);
+
+  font-size: 0.95rem;
+
+  line-height: 1.5;
+
+  margin-bottom: 15px;
+
+}
+
+
+/* Quantidade */
+
+.kit-quantity {
+
+  color: var(--text-color);
+
+  font-size: 0.9rem;
+
+  line-height: 1.8;
+
+  margin-bottom: 15px;
+
+}
+
+
+/* Preço */
+
+.kit-price {
+
+  color: var(--primary-neon);
+
+  font-family: 'Poppins', sans-serif;
+
+  font-size: 1.4rem;
+
+  font-weight: 700;
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+   ========================================= */
+
+@media (max-width: 800px) {
+
+  .kits-container {
+
+    grid-template-columns: 1fr 1fr;
+
+  }
+
+}
+
+
+@media (max-width: 550px) {
+
+  .kits-container {
+
+    grid-template-columns: 1fr;
+
+  }
+
+}
